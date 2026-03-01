@@ -53,3 +53,4 @@ To use this scraper, you need the generic Thread ID for the conversation you wan
 -   **Anti-Detection**: Randomized delays and human-like scrolling.
 -   **Resilience**: Uses accessibility roles (ARIA) instead of brittle CSS classes.
 -   **Deduplication**: Ensures no duplicate messages are saved.
+ChoCuanDoan
